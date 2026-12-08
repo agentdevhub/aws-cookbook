@@ -1,0 +1,154 @@
+{
+  "diagrams": [
+    {
+      "source": "01-global-infra.drawio",
+      "outputs": [
+        "01-general-overview/arch-global-infra.svg"
+      ]
+    },
+    {
+      "source": "02-multi-account-iac.drawio",
+      "outputs": [
+        "02-operations-and-career/arch-multi-account-iac.svg"
+      ]
+    },
+    {
+      "source": "03-security-defense.drawio",
+      "outputs": [
+        "03-security-identity/arch-security-defense.svg"
+      ]
+    },
+    {
+      "source": "04-vpc-privatelink.drawio",
+      "outputs": [
+        "04-networking-cdn/01-vpc/arch-vpc-privatelink.svg"
+      ]
+    },
+    {
+      "source": "04-edge-cdn-elb.drawio",
+      "outputs": [
+        "04-networking-cdn/arch-edge-cdn-elb.svg"
+      ]
+    },
+    {
+      "source": "04-hybrid-direct-connect.drawio",
+      "outputs": [
+        "04-networking-cdn/08-direct-connect/arch-hybrid-direct-connect.svg"
+      ]
+    },
+    {
+      "source": "05-storage-lifecycle.drawio",
+      "outputs": [
+        "05-storage/arch-storage-lifecycle.svg"
+      ]
+    },
+    {
+      "source": "06-compute-asg-ami.drawio",
+      "outputs": [
+        "06-compute/arch-compute-asg-ami.svg"
+      ]
+    },
+    {
+      "source": "06-batch-compute.drawio",
+      "outputs": [
+        "06-compute/05-batch/arch-batch-compute.svg"
+      ]
+    },
+    {
+      "source": "07-rds-aurora-cache.drawio",
+      "outputs": [
+        "07-databases-caching/arch-rds-aurora-cache.svg"
+      ]
+    },
+    {
+      "source": "07-dynamodb-cdc.drawio",
+      "outputs": [
+        "07-databases-caching/08-dynamodb/arch-dynamodb-cdc.svg"
+      ]
+    },
+    {
+      "source": "08-containers-fargate.drawio",
+      "outputs": [
+        "08-containers-serverless/arch-containers-fargate.svg"
+      ]
+    },
+    {
+      "source": "08-serverless-workflow.drawio",
+      "outputs": [
+        "08-containers-serverless/06-step-functions/arch-serverless-workflow.svg"
+      ]
+    },
+    {
+      "source": "09-messaging-fanout.drawio",
+      "outputs": [
+        "09-messaging-integration/arch-messaging-fanout.svg"
+      ]
+    },
+    {
+      "source": "10-streaming-analytics.drawio",
+      "outputs": [
+        "10-analytics-streaming/arch-streaming-analytics.svg"
+      ]
+    },
+    {
+      "source": "11-observability-iac.drawio",
+      "outputs": [
+        "11-governance-automation/arch-observability-iac.svg"
+      ]
+    },
+    {
+      "source": "12-mobile-amplify-qa.drawio",
+      "outputs": [
+        "12-mobile-iot/02-mobile-hub/arch-mobile-amplify-qa.svg"
+      ]
+    },
+    {
+      "source": "12-iot-greengrass.drawio",
+      "outputs": [
+        "12-mobile-iot/03-iot/arch-iot-greengrass.svg"
+      ]
+    },
+    {
+      "source": "13-stage-1-single-node.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-1-single-node.svg"
+      ]
+    },
+    {
+      "source": "13-stage-2-db-separation.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-2-db-separation.svg"
+      ]
+    },
+    {
+      "source": "13-stage-3-alb-cdn-asg.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-3-alb-cdn-asg.svg"
+      ]
+    },
+    {
+      "source": "13-stage-4-cache-waf-ha.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-4-cache-waf-ha.svg"
+      ]
+    },
+    {
+      "source": "13-stage-5-observability-iac.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-5-observability-iac.svg"
+      ]
+    },
+    {
+      "source": "13-stage-6-async-workers.drawio",
+      "outputs": [
+        "13-architecture-evolution/stage-6-async-workers.svg"
+      ]
+    },
+    {
+      "source": "14-data-transfer-topology.drawio",
+      "outputs": [
+        "14-ha-and-cost/arch-data-transfer-costs.svg"
+      ]
+    }
+  ]
+}

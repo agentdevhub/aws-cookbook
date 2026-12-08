@@ -1,0 +1,2 @@
+pdf-book-exporter @ git+https://github.com/rootsongjc/pdf-book-exporter@2a94223172e301d7339cadae6b199d984b44ceac
+PyYAML==6.0.3

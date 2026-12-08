@@ -1,0 +1,17 @@
+AWS Cookbook / AWS 实战手册
+Copyright © 2026 AgentDevHub.
+本项目原创内容版权归 AgentDevHub 所有。
+
+Adapted from The Open Guide to Amazon Web Services:
+https://github.com/open-guides/og-aws
+Copyright remains with its original contributors.
+Original license: Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include Chinese adaptation, reorganized chapters, updated explanations,
+service examples, architecture diagrams and PDF/EPUB publishing support.
+
+Handbook content is distributed under CC BY-SA 4.0.
+Third-party software retains its respective license:
+- rootsongjc/pdf-book-exporter: https://github.com/rootsongjc/pdf-book-exporter
+- DayuanJiang/next-ai-draw-io: https://github.com/DayuanJiang/next-ai-draw-io
+AWS and other product names are trademarks of their respective owners.
